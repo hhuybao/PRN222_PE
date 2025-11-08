@@ -1,0 +1,387 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|d:\\semester\\ky 8(fa25)\\prn2\\pe\\pe\\testpe1\\testpe1\\views\\teams\\lecturerindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|solutionrelative:testpe1\\views\\teams\\lecturerindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|d:\\semester\\ky 8(fa25)\\prn2\\pe\\pe\\testpe1\\testpe1\\controllers\\teamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|solutionrelative:testpe1\\controllers\\teamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|d:\\semester\\ky 8(fa25)\\prn2\\pe\\pe\\testpe1\\testpe1\\views\\projects\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|solutionrelative:testpe1\\views\\projects\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|d:\\semester\\ky 8(fa25)\\prn2\\pe\\pe\\testpe1\\testpe1\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|solutionrelative:testpe1\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80E963BC-5EAF-4F7A-A13D-0FE63623E973}|GroupProjectRepositories\\GroupProjectRepositories.csproj|d:\\semester\\ky 8(fa25)\\prn2\\pe\\pe\\testpe1\\groupprojectrepositories\\repositories\\projectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80E963BC-5EAF-4F7A-A13D-0FE63623E973}|GroupProjectRepositories\\GroupProjectRepositories.csproj|solutionrelative:groupprojectrepositories\\repositories\\projectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|d:\\semester\\ky 8(fa25)\\prn2\\pe\\pe\\testpe1\\testpe1\\models\\gameprojectviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|solutionrelative:testpe1\\models\\gameprojectviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73B81C49-C448-4953-A7CD-090BD959E436}|GroupProjectDataAccess\\GroupProjectDataAccess.csproj|d:\\semester\\ky 8(fa25)\\prn2\\pe\\pe\\testpe1\\groupprojectdataaccess\\dao\\genericdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73B81C49-C448-4953-A7CD-090BD959E436}|GroupProjectDataAccess\\GroupProjectDataAccess.csproj|solutionrelative:groupprojectdataaccess\\dao\\genericdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|d:\\semester\\ky 8(fa25)\\prn2\\pe\\pe\\testpe1\\testpe1\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|solutionrelative:testpe1\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{325DEE47-BEC4-4B41-9E07-66057ECD5457}|GroupProjectServices\\GroupProjectServices.csproj|d:\\semester\\ky 8(fa25)\\prn2\\pe\\pe\\testpe1\\groupprojectservices\\services\\genericservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{325DEE47-BEC4-4B41-9E07-66057ECD5457}|GroupProjectServices\\GroupProjectServices.csproj|solutionrelative:groupprojectservices\\services\\genericservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{325DEE47-BEC4-4B41-9E07-66057ECD5457}|GroupProjectServices\\GroupProjectServices.csproj|d:\\semester\\ky 8(fa25)\\prn2\\pe\\pe\\testpe1\\groupprojectservices\\services\\projectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{325DEE47-BEC4-4B41-9E07-66057ECD5457}|GroupProjectServices\\GroupProjectServices.csproj|solutionrelative:groupprojectservices\\services\\projectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|d:\\semester\\ky 8(fa25)\\prn2\\pe\\pe\\testpe1\\testpe1\\views\\teams\\studentindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|solutionrelative:testpe1\\views\\teams\\studentindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73B81C49-C448-4953-A7CD-090BD959E436}|GroupProjectDataAccess\\GroupProjectDataAccess.csproj|d:\\semester\\ky 8(fa25)\\prn2\\pe\\pe\\testpe1\\groupprojectdataaccess\\dao\\teamdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73B81C49-C448-4953-A7CD-090BD959E436}|GroupProjectDataAccess\\GroupProjectDataAccess.csproj|solutionrelative:groupprojectdataaccess\\dao\\teamdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{325DEE47-BEC4-4B41-9E07-66057ECD5457}|GroupProjectServices\\GroupProjectServices.csproj|d:\\semester\\ky 8(fa25)\\prn2\\pe\\pe\\testpe1\\groupprojectservices\\services\\teamservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{325DEE47-BEC4-4B41-9E07-66057ECD5457}|GroupProjectServices\\GroupProjectServices.csproj|solutionrelative:groupprojectservices\\services\\teamservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|d:\\semester\\ky 8(fa25)\\prn2\\pe\\pe\\testpe1\\testpe1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|solutionrelative:testpe1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|d:\\semester\\ky 8(fa25)\\prn2\\pe\\pe\\testpe1\\testpe1\\views\\teams\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|solutionrelative:testpe1\\views\\teams\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|d:\\semester\\ky 8(fa25)\\prn2\\pe\\pe\\testpe1\\testpe1\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|solutionrelative:testpe1\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|d:\\semester\\ky 8(fa25)\\prn2\\pe\\pe\\testpe1\\testpe1\\views\\projects\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|solutionrelative:testpe1\\views\\projects\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|d:\\semester\\ky 8(fa25)\\prn2\\pe\\pe\\testpe1\\testpe1\\views\\projects\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|solutionrelative:testpe1\\views\\projects\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|d:\\semester\\ky 8(fa25)\\prn2\\pe\\pe\\testpe1\\testpe1\\views\\projects\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|solutionrelative:testpe1\\views\\projects\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|d:\\semester\\ky 8(fa25)\\prn2\\pe\\pe\\testpe1\\testpe1\\views\\projects\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{812FBEE2-9158-4C7C-AB51-AB26C3A0DDB7}|TESTPE1\\TESTPE1.csproj|solutionrelative:testpe1\\views\\projects\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 23,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProjectRepository.cs",
+              "DocumentMoniker": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\GroupProjectRepositories\\Repositories\\ProjectRepository.cs",
+              "RelativeDocumentMoniker": "GroupProjectRepositories\\Repositories\\ProjectRepository.cs",
+              "ToolTip": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\GroupProjectRepositories\\Repositories\\ProjectRepository.cs",
+              "RelativeToolTip": "GroupProjectRepositories\\Repositories\\ProjectRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T04:02:57.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GameProjectViewModel.cs",
+              "DocumentMoniker": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Models\\GameProjectViewModel.cs",
+              "RelativeDocumentMoniker": "TESTPE1\\Models\\GameProjectViewModel.cs",
+              "ToolTip": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Models\\GameProjectViewModel.cs",
+              "RelativeToolTip": "TESTPE1\\Models\\GameProjectViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T03:57:00.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "TESTPE1\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "TESTPE1\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T03:56:57.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProjectService.cs",
+              "DocumentMoniker": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\GroupProjectServices\\Services\\ProjectService.cs",
+              "RelativeDocumentMoniker": "GroupProjectServices\\Services\\ProjectService.cs",
+              "ToolTip": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\GroupProjectServices\\Services\\ProjectService.cs",
+              "RelativeToolTip": "GroupProjectServices\\Services\\ProjectService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T03:31:54.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TeamDAO.cs",
+              "DocumentMoniker": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\GroupProjectDataAccess\\DAO\\TeamDAO.cs",
+              "RelativeDocumentMoniker": "GroupProjectDataAccess\\DAO\\TeamDAO.cs",
+              "ToolTip": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\GroupProjectDataAccess\\DAO\\TeamDAO.cs",
+              "RelativeToolTip": "GroupProjectDataAccess\\DAO\\TeamDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T03:20:56.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GenericDAO.cs",
+              "DocumentMoniker": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\GroupProjectDataAccess\\DAO\\GenericDAO.cs",
+              "RelativeDocumentMoniker": "GroupProjectDataAccess\\DAO\\GenericDAO.cs",
+              "ToolTip": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\GroupProjectDataAccess\\DAO\\GenericDAO.cs",
+              "RelativeToolTip": "GroupProjectDataAccess\\DAO\\GenericDAO.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAAAG4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T03:20:45.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GenericService.cs",
+              "DocumentMoniker": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\GroupProjectServices\\Services\\GenericService.cs",
+              "RelativeDocumentMoniker": "GroupProjectServices\\Services\\GenericService.cs",
+              "ToolTip": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\GroupProjectServices\\Services\\GenericService.cs",
+              "RelativeToolTip": "GroupProjectServices\\Services\\GenericService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAgwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T03:20:37.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TeamService.cs",
+              "DocumentMoniker": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\GroupProjectServices\\Services\\TeamService.cs",
+              "RelativeDocumentMoniker": "GroupProjectServices\\Services\\TeamService.cs",
+              "ToolTip": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\GroupProjectServices\\Services\\TeamService.cs",
+              "RelativeToolTip": "GroupProjectServices\\Services\\TeamService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T03:20:25.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Views\\Teams\\Create.cshtml",
+              "RelativeDocumentMoniker": "TESTPE1\\Views\\Teams\\Create.cshtml",
+              "ToolTip": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Views\\Teams\\Create.cshtml",
+              "RelativeToolTip": "TESTPE1\\Views\\Teams\\Create.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAUwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T15:01:25.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "TESTPE1\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "TESTPE1\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAwwHUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T14:57:44.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Views\\Projects\\Delete.cshtml",
+              "RelativeDocumentMoniker": "TESTPE1\\Views\\Projects\\Delete.cshtml",
+              "ToolTip": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Views\\Projects\\Delete.cshtml",
+              "RelativeToolTip": "TESTPE1\\Views\\Projects\\Delete.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAUwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T12:42:08.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Views\\Projects\\Details.cshtml",
+              "RelativeDocumentMoniker": "TESTPE1\\Views\\Projects\\Details.cshtml",
+              "ToolTip": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Views\\Projects\\Details.cshtml",
+              "RelativeToolTip": "TESTPE1\\Views\\Projects\\Details.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAUwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T12:40:35.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Views\\Projects\\Edit.cshtml",
+              "RelativeDocumentMoniker": "TESTPE1\\Views\\Projects\\Edit.cshtml",
+              "ToolTip": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Views\\Projects\\Edit.cshtml",
+              "RelativeToolTip": "TESTPE1\\Views\\Projects\\Edit.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAUwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T12:35:38.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Views\\Projects\\Create.cshtml",
+              "RelativeDocumentMoniker": "TESTPE1\\Views\\Projects\\Create.cshtml",
+              "ToolTip": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Views\\Projects\\Create.cshtml",
+              "RelativeToolTip": "TESTPE1\\Views\\Projects\\Create.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T12:35:36.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Views\\Projects\\Index.cshtml",
+              "RelativeDocumentMoniker": "TESTPE1\\Views\\Projects\\Index.cshtml",
+              "ToolTip": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Views\\Projects\\Index.cshtml",
+              "RelativeToolTip": "TESTPE1\\Views\\Projects\\Index.cshtml",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAQwF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T12:30:51.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProjectsController.cs",
+              "DocumentMoniker": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Controllers\\ProjectsController.cs",
+              "RelativeDocumentMoniker": "TESTPE1\\Controllers\\ProjectsController.cs",
+              "ToolTip": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Controllers\\ProjectsController.cs",
+              "RelativeToolTip": "TESTPE1\\Controllers\\ProjectsController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAQwFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T12:29:24.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StudentIndex.cshtml",
+              "DocumentMoniker": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Views\\Teams\\StudentIndex.cshtml",
+              "RelativeDocumentMoniker": "TESTPE1\\Views\\Teams\\StudentIndex.cshtml",
+              "ToolTip": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Views\\Teams\\StudentIndex.cshtml",
+              "RelativeToolTip": "TESTPE1\\Views\\Teams\\StudentIndex.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T12:28:48.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LecturerIndex.cshtml",
+              "DocumentMoniker": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Views\\Teams\\LecturerIndex.cshtml",
+              "RelativeDocumentMoniker": "TESTPE1\\Views\\Teams\\LecturerIndex.cshtml",
+              "ToolTip": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Views\\Teams\\LecturerIndex.cshtml*",
+              "RelativeToolTip": "TESTPE1\\Views\\Teams\\LecturerIndex.cshtml*",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAUwF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T12:28:47.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TeamsController.cs",
+              "DocumentMoniker": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Controllers\\TeamsController.cs",
+              "RelativeDocumentMoniker": "TESTPE1\\Controllers\\TeamsController.cs",
+              "ToolTip": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Controllers\\TeamsController.cs",
+              "RelativeToolTip": "TESTPE1\\Controllers\\TeamsController.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAgwCAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T12:27:56.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TESTPE1\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Semester\\Ky 8(FA25)\\PRN2\\PE\\PE\\TestPE1\\TESTPE1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TESTPE1\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAUwFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T12:27:06.443Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

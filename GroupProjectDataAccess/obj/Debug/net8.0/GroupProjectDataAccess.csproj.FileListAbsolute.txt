@@ -1,0 +1,15 @@
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectDataAccess\bin\Debug\net8.0\GroupProjectDataAccess.deps.json
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectDataAccess\bin\Debug\net8.0\GroupProjectDataAccess.dll
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectDataAccess\bin\Debug\net8.0\GroupProjectDataAccess.pdb
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectDataAccess\bin\Debug\net8.0\GroupProjectBusiness.dll
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectDataAccess\bin\Debug\net8.0\GroupProjectBusiness.pdb
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectDataAccess\obj\Debug\net8.0\GroupProjectDataAccess.csproj.AssemblyReference.cache
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectDataAccess\obj\Debug\net8.0\GroupProjectDataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectDataAccess\obj\Debug\net8.0\GroupProjectDataAccess.AssemblyInfoInputs.cache
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectDataAccess\obj\Debug\net8.0\GroupProjectDataAccess.AssemblyInfo.cs
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectDataAccess\obj\Debug\net8.0\GroupProjectDataAccess.csproj.CoreCompileInputs.cache
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectDataAccess\obj\Debug\net8.0\GroupPro.0DFAB1A6.Up2Date
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectDataAccess\obj\Debug\net8.0\GroupProjectDataAccess.dll
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectDataAccess\obj\Debug\net8.0\refint\GroupProjectDataAccess.dll
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectDataAccess\obj\Debug\net8.0\GroupProjectDataAccess.pdb
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectDataAccess\obj\Debug\net8.0\ref\GroupProjectDataAccess.dll

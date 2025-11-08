@@ -1,0 +1,17 @@
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectRepositories\bin\Debug\net8.0\GroupProjectRepositories.deps.json
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectRepositories\bin\Debug\net8.0\GroupProjectRepositories.dll
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectRepositories\bin\Debug\net8.0\GroupProjectRepositories.pdb
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectRepositories\bin\Debug\net8.0\GroupProjectBusiness.dll
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectRepositories\bin\Debug\net8.0\GroupProjectDataAccess.dll
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectRepositories\bin\Debug\net8.0\GroupProjectBusiness.pdb
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectRepositories\bin\Debug\net8.0\GroupProjectDataAccess.pdb
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectRepositories\obj\Debug\net8.0\GroupProjectRepositories.csproj.AssemblyReference.cache
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectRepositories\obj\Debug\net8.0\GroupProjectRepositories.GeneratedMSBuildEditorConfig.editorconfig
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectRepositories\obj\Debug\net8.0\GroupProjectRepositories.AssemblyInfoInputs.cache
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectRepositories\obj\Debug\net8.0\GroupProjectRepositories.AssemblyInfo.cs
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectRepositories\obj\Debug\net8.0\GroupProjectRepositories.csproj.CoreCompileInputs.cache
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectRepositories\obj\Debug\net8.0\GroupPro.F8D09195.Up2Date
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectRepositories\obj\Debug\net8.0\GroupProjectRepositories.dll
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectRepositories\obj\Debug\net8.0\refint\GroupProjectRepositories.dll
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectRepositories\obj\Debug\net8.0\GroupProjectRepositories.pdb
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectRepositories\obj\Debug\net8.0\ref\GroupProjectRepositories.dll

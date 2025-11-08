@@ -1,0 +1,14 @@
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectBusiness\bin\Debug\net8.0\GroupProjectBusiness.deps.json
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectBusiness\bin\Debug\net8.0\GroupProjectBusiness.runtimeconfig.json
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectBusiness\bin\Debug\net8.0\GroupProjectBusiness.dll
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectBusiness\bin\Debug\net8.0\GroupProjectBusiness.pdb
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectBusiness\obj\Debug\net8.0\GroupProjectBusiness.csproj.AssemblyReference.cache
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectBusiness\obj\Debug\net8.0\GroupProjectBusiness.GeneratedMSBuildEditorConfig.editorconfig
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectBusiness\obj\Debug\net8.0\GroupProjectBusiness.AssemblyInfoInputs.cache
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectBusiness\obj\Debug\net8.0\GroupProjectBusiness.AssemblyInfo.cs
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectBusiness\obj\Debug\net8.0\GroupProjectBusiness.csproj.CoreCompileInputs.cache
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectBusiness\obj\Debug\net8.0\GroupProjectBusiness.dll
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectBusiness\obj\Debug\net8.0\refint\GroupProjectBusiness.dll
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectBusiness\obj\Debug\net8.0\GroupProjectBusiness.pdb
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectBusiness\obj\Debug\net8.0\GroupProjectBusiness.genruntimeconfig.cache
+D:\Semester\Ky 8(FA25)\PRN2\PE\PE\TestPE1\GroupProjectBusiness\obj\Debug\net8.0\ref\GroupProjectBusiness.dll
